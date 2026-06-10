@@ -1,0 +1,13 @@
+.container {
+    width: 50%;
+    margin: 5% auto;
+    border: 2px solid white;
+    padding: 5%;
+    border-radius: 5%;
+
+    background-color: darkgray;
+    color: black;
+    border-color: aqua;
+
+}
+
